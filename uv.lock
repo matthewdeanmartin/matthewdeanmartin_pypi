@@ -2061,7 +2061,7 @@ wheels = [
 
 [[package]]
 name = "keepachangelog-manager-fork"
-version = "6.10.1"
+version = "6.12.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "inquirer" },
@@ -2072,9 +2072,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5c/e9/a4127d0473f22392829d958ea302b1d08cbf82c51cb01fe183090468e5b2/keepachangelog_manager_fork-6.10.1.tar.gz", hash = "sha256:49beb0519abf967f858d426b075d11a02e028c8302c49abd9b60419d9c91a845", size = 1380469, upload-time = "2026-10-14T02:32:22.179Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9b/dc/9c3b658b42fc03dfdcbab1bd2f02fc4e51d256b34237b60d07c03b793a35/keepachangelog_manager_fork-6.12.0.tar.gz", hash = "sha256:5bab8e63dda9a9f1a85dcac0c9c62bf2c975bcc35ac955cc2fc5e06270f485db", size = 1414645, upload-time = "2026-12-22T21:10:43.34Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2a/1f/56392e4bf05bcc1b7e7fb6b690f224ddd29fb2dc55a336e6935f97e5440a/keepachangelog_manager_fork-6.10.1-py3-none-any.whl", hash = "sha256:1721af756fa27ea39ffbdbd0f9ab4dbbdf034e773a7251b29855557852376858", size = 217233, upload-time = "2026-10-14T02:32:20.759Z" },
+    { url = "https://files.pythonhosted.org/packages/8c/52/7ab6b7f200ff07ccbae34ebf0c932a0c4857ad0603a9b2d6366974072fd0/keepachangelog_manager_fork-6.12.0-py3-none-any.whl", hash = "sha256:437f52f4588f0f5d435a1811c4018dcbf498c200cf95eeb475639548d6e00967", size = 239879, upload-time = "2026-12-22T21:10:42.193Z" },
 ]
 
 [[package]]
@@ -3762,7 +3762,7 @@ dev = [
     { name = "interrogate", specifier = ">=1.5.0" },
     { name = "isort", specifier = ">=6.0.0" },
     { name = "jiggle-version", specifier = ">=2.1.0" },
-    { name = "keepachangelog-manager-fork", specifier = "==6.10.1" },
+    { name = "keepachangelog-manager-fork", specifier = "==6.12.0" },
     { name = "linkcheckmd", specifier = ">=1.4.0" },
     { name = "mdformat", specifier = ">=1.0.0" },
     { name = "metametameta", specifier = ">=0.1.5" },
