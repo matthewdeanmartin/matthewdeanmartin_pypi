@@ -911,13 +911,6 @@ def cmd_doctor(args: argparse.Namespace) -> None:
         ok_check("pyyaml (FUNDING.yml support)")
     else:
         info_check("pyyaml not installed", "needed for FUNDING.yml import")
-    if util.find_spec("orjson") is not None:
-        ok_check("orjson (faster JSON parsing)")
-    else:
-        info_check(
-            "orjson not installed",
-            "install with pypi-profile[fast] for faster JSON work",
-        )
     if util.find_spec("rtoml") is not None:
         ok_check("rtoml (faster TOML parsing)")
     else:

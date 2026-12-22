@@ -46,7 +46,7 @@ dependencies = [
 fetch = []
 build = []
 all = []
-fast = ["orjson>=3.10.0", "rtoml>=0.13.0"]
+fast = ["rtoml>=0.13.0"]
 # sign extra kept for backwards compatibility; keyring and py-minisign are now core deps
 sign = []
 

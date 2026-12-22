@@ -9,13 +9,7 @@ from collections.abc import Callable
 from pathlib import Path
 from typing import Any, cast
 
-# importlib keeps the optional accelerators typed the same whether or not they are installed.
-orjson: types.ModuleType | None
-try:
-    orjson = importlib.import_module("orjson")
-except ImportError:
-    orjson = None
-
+# importlib keeps the optional accelerator typed the same whether or not it is installed.
 rtoml: types.ModuleType | None
 try:
     rtoml = importlib.import_module("rtoml")
@@ -24,10 +18,10 @@ except ImportError:
 
 import tomllib as stdlib_toml  # noqa: E402
 
-JSON_BACKEND = "orjson" if orjson is not None else "json"
+JSON_BACKEND = "json"
 TOML_BACKEND = "rtoml" if rtoml is not None else stdlib_toml.__name__
 
-JSONDecodeError = orjson.JSONDecodeError if orjson is not None else stdlib_json.JSONDecodeError
+JSONDecodeError = stdlib_json.JSONDecodeError
 
 
 class TOMLDecodeError(ValueError):
@@ -41,9 +35,7 @@ def _normalize_text(data: str | bytes | bytearray | memoryview) -> str:
 
 
 def json_loads(data: str | bytes | bytearray | memoryview) -> Any:
-    """Load JSON from text or bytes, preferring orjson when available."""
-    if orjson is not None:
-        return orjson.loads(data)
+    """Load JSON from text or bytes."""
     return stdlib_json.loads(_normalize_text(data))
 
 
@@ -55,20 +47,14 @@ def json_dumps(
     separators: tuple[str, str] | None = None,
     default: Callable[[Any], Any] | None = None,
 ) -> str:
-    """Dump JSON to text, using orjson when the requested options fit."""
-    if orjson is not None and separators in (None, (",", ":")) and indent in (None, 2):
-        option = 0
-        if sort_keys:
-            option |= orjson.OPT_SORT_KEYS
-        if indent == 2:
-            option |= orjson.OPT_INDENT_2
-        return cast(bytes, orjson.dumps(value, default=default, option=option)).decode("utf-8")
+    """Dump JSON to text."""
     return stdlib_json.dumps(
         value,
         indent=indent,
         sort_keys=sort_keys,
         separators=separators,
         default=default,
+        ensure_ascii=False,
     )
 
 
@@ -81,13 +67,6 @@ def json_dumps_bytes(
     default: Callable[[Any], Any] | None = None,
 ) -> bytes:
     """Dump JSON to UTF-8 bytes."""
-    if orjson is not None and separators in (None, (",", ":")) and indent in (None, 2):
-        option = 0
-        if sort_keys:
-            option |= orjson.OPT_SORT_KEYS
-        if indent == 2:
-            option |= orjson.OPT_INDENT_2
-        return cast(bytes, orjson.dumps(value, default=default, option=option))
     return json_dumps(
         value,
         indent=indent,
