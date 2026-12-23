@@ -47,6 +47,17 @@ jobs:
             --resume-file matthewdeanmartin/resume.json \
             --base-url /matthewdeanmartin_pypi
 
+      # Every built page except the resume, whose public copy is the resume site.
+      - name: Write sitemap
+        run: |
+          {
+            echo '<?xml version="1.0" encoding="UTF-8"?>'
+            echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+            find dist -name index.html -not -path 'dist/resume/*' -printf '%P\n' | sort |
+              sed -E 's#index\.html$##; s#.*#  <url><loc>https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/&</loc></url>#'
+            echo '</urlset>'
+          } > dist/sitemap.xml
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5.0.1
         with:
