@@ -1,5 +1,7 @@
 # matthewdeanmartin_pypi
 
+[Product page](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/)
+
 Monorepo for the **pypi-profile** project — the missing PyPI profile page.
 
 Bata: Rapidly evolving.

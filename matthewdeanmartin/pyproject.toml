@@ -24,6 +24,7 @@ dependencies = [
 ]
 
 [project.urls]
+Documentation = "https://matthewdeanmartin-pypi.readthedocs.io/en/latest/"
 Repository = "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi"
 homepage = "https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/"
 

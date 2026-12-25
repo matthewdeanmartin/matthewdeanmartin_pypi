@@ -52,7 +52,7 @@ sign = []
 
 [project.urls]
 Repository = "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi"
-homepage = "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi"
+homepage = "https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/"
 issues = "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi/issues/"
 Documentation = "https://matthewdeanmartin-pypi.readthedocs.io/en/latest/"
 
