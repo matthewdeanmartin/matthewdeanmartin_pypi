@@ -1,31 +1,28 @@
+---
 name: Create pypi-profile Draft Release
-
+concurrency: draft-release
 on:
   push:
     branches: [main]
-    paths:
-      - "pypi_profile/**"
-      - ".github/workflows/draft_release_pypi_profile.yml"
   workflow_dispatch:
-
-concurrency: changelog-pypi-profile
-
 permissions:
-  contents: write
-
+  contents: read
 jobs:
-  draft:
+  release:
+    name: Draft the merged, unpublished version
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: pypi_profile
+    permissions:
+      contents: write # Create or update the draft release.
     steps:
       - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
       - uses: astral-sh/setup-uv@v10.4.2
-      - name: Create or update pypi-profile draft
+        with:
+          enable-cache: false
+      - name: Create draft release
+        working-directory: pypi_profile
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: uvx --from keepachangelog-manager-fork==6.10.1 kaclm github-release --repository "$GITHUB_REPOSITORY" --draft
+        run: uvx --from keepachangelog-manager-fork==6.13.0 kaclm github-release --repository "$GITHUB_REPOSITORY" --pending-only
