@@ -4,7 +4,7 @@ version = "0.3.0"
 description = "The missing PyPI(tm) profile page — link your profile with signatures. Not associated with PSF."
 readme = "README.md"
 authors = [{ name = "Matthew Martin", email = "matthewdeanmartin@gmail.com" }]
-keywords = ["pypi", "profile"]
+keywords = ["pypi", "developer-profile", "package-metadata", "plugin-system"]
 license = "Apache-2.0"
 requires-python = ">=3.11"
 classifiers = [
@@ -18,6 +18,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
+    "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
 ]
 dependencies = [
     "pluggy>=1.5.0",
