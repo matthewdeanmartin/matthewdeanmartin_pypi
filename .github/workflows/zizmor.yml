@@ -39,3 +39,9 @@ jobs:
         with:
           sarif_file: results.sarif
           category: zizmor
+
+      # SARIF output never fails the job, so audit again for the exit code.
+      - name: Fail on findings
+        run: uvx zizmor==1.33.1 .github/workflows
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
