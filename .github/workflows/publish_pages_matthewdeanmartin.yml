@@ -58,6 +58,9 @@ jobs:
             echo '</urlset>'
           } > dist/sitemap.xml
 
+      - name: Apply security policies to the built pages
+        working-directory: .
+        run: python3 -X utf8 .github/pages_policy.py dist
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5.0.1
         with:
