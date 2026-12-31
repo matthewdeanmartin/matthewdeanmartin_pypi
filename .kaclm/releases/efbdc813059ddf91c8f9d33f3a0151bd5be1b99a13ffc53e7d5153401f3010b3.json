@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "tag": "pypi-profile-v0.4.0",
+  "version": "0.4.0",
+  "base_sha": "ab97129bbff75710bea2ac5f849c3a26f6c63a08",
+  "component": "pypi-profile",
+  "repository": "matthewdeanmartin/matthewdeanmartin_pypi",
+  "release_id": null,
+  "tag_sha": "",
+  "changelog": "pypi_profile/CHANGELOG.md",
+  "version_files": [
+    "pypi_profile/pyproject.toml",
+    "pypi_profile/pypi_profile/__about__.py",
+    "uv.lock"
+  ]
+}
