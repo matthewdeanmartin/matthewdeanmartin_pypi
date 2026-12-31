@@ -144,6 +144,20 @@ def find_profile(source: str) -> Path:
     # Try installed package dist-info
     try:
         dist = meta.distribution(source)
+        for package_file in dist.files or ():
+            if package_file.name == "pypi_profile.toml":
+                profile_path = Path(str(dist.locate_file(package_file)))
+                if profile_path.is_file():
+                    return profile_path
+        # Editable installations may list only the import hook in RECORD.
+        for entry in dist.entry_points:
+            if entry.group == "pypi_profile.plugins":
+                try:
+                    profile_path = Path(str(resources.files(entry.module).joinpath("pypi_profile.toml")))
+                except (ModuleNotFoundError, TypeError):
+                    continue
+                if profile_path.is_file():
+                    return profile_path
         data_path = dist.locate_file("pypi_profile.toml")
         if Path(str(data_path)).exists():
             logger.debug("Found profile via dist-info for package %r", source)

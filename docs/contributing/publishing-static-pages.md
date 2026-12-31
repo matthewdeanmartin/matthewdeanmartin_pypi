@@ -4,6 +4,12 @@ This page walks through setting up your own profile package — a Python package
 `pypi_profile.toml` and can be published to PyPI — and then automatically deploying the generated
 static site to GitHub Pages on every push.
 
+## Content Security Policy
+
+The builder places a CSP meta tag before the first stylesheet in every exported HTML page. Upload the generated `static/` directory alongside the HTML so the browser can load the bundled scripts, stylesheet, and icons. The verification page also fetches its own JSON endpoint and the profile README from `raw.githubusercontent.com`.
+
+The live server sends the policy as an HTTP header and disallows framing. Static hosts that support custom headers can also set `frame-ancestors` there. [MDN Content Security Policy guide](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)
+
 ## What you are building
 
 By the end of this guide you will have:

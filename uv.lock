@@ -2080,7 +2080,7 @@ wheels = [
 
 [[package]]
 name = "keepachangelog-manager-fork"
-version = "6.13.0"
+version = "6.14.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "inquirer" },
@@ -2091,9 +2091,9 @@ dependencies = [
     { name = "tomlkit" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/99/33/828229b2899cdc2cffef5979f947527f438ef5e3c59d4af71eb2f1839c52/keepachangelog_manager_fork-6.13.0.tar.gz", hash = "sha256:4bc4776d4f936e9cd3732401742fa5247c9662930dc96b4eb16a5b32754c04d1", size = 1379524, upload-time = "2026-12-24T19:52:59.496Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/dc/205aacabfd71fa34af9dfac668d336ce9aece97586e498a9f2ccc1bbbba9/keepachangelog_manager_fork-6.14.0.tar.gz", hash = "sha256:70bf034c91514ebea5d2de78728cd7bdfb507b947217d5d45acb3acfe71a729a", size = 1441893, upload-time = "2026-12-31T00:00:43.174Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/09/26/38c156a70cff8f091fbb3fc641142a0ac1b8eec96d8342cd3e50607fb616/keepachangelog_manager_fork-6.13.0-py3-none-any.whl", hash = "sha256:74f5d3cf51d2d8c30aaca9dbf5e1382efe2bbe2277b039e5560259a2e77c8b73", size = 251674, upload-time = "2026-12-24T19:52:57.826Z" },
+    { url = "https://files.pythonhosted.org/packages/a4/a9/42941b155a99c0619f05b57c154ab9f7b1542c171a7d3eb17813ce308ccb/keepachangelog_manager_fork-6.14.0-py3-none-any.whl", hash = "sha256:a506e99e4d314f89ce4262255154f98a295ba86d6d7d6a3aab51bb2ed8af918d", size = 288767, upload-time = "2026-12-31T00:00:41.598Z" },
 ]
 
 [[package]]
@@ -3706,6 +3706,7 @@ source = { editable = "pypi_profile" }
 dependencies = [
     { name = "cryptography" },
     { name = "fastapi" },
+    { name = "httpx2" },
     { name = "jinja2" },
     { name = "keyring" },
     { name = "pluggy" },
@@ -3778,6 +3779,7 @@ dev = [
 requires-dist = [
     { name = "cryptography", specifier = ">=41.0.0" },
     { name = "fastapi", specifier = ">=0.115.0" },
+    { name = "httpx2", specifier = ">=2.0.0" },
     { name = "jinja2", specifier = ">=3.1.0" },
     { name = "keyring", specifier = ">=25.7.0" },
     { name = "pluggy", specifier = ">=1.5.0" },
@@ -3786,7 +3788,7 @@ requires-dist = [
     { name = "pydantic", specifier = ">=2.0.0" },
     { name = "rtoml", marker = "extra == 'fast'", specifier = ">=0.13.0" },
     { name = "schema-resume-validator", specifier = ">=1.1.0" },
-    { name = "starlette", specifier = ">=0.37.2" },
+    { name = "starlette", specifier = ">=1.11.2" },
     { name = "uvicorn", specifier = ">=0.30.0" },
 ]
 provides-extras = ["fetch", "build", "all", "fast", "sign"]
@@ -3810,7 +3812,7 @@ dev = [
     { name = "interrogate", specifier = ">=1.5.0" },
     { name = "isort", specifier = ">=6.0.0" },
     { name = "jiggle-version", specifier = ">=2.1.0" },
-    { name = "keepachangelog-manager-fork", specifier = "==6.13.0" },
+    { name = "keepachangelog-manager-fork", specifier = "==6.14.0" },
     { name = "linkcheckmd", specifier = ">=1.4.0" },
     { name = "mdformat", specifier = ">=1.0.0" },
     { name = "metametameta", specifier = ">=0.1.5" },

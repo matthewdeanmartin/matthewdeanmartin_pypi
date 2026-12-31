@@ -40,16 +40,13 @@ jobs:
         with:
           enable-cache: false
       - name: Install dependencies
-        working-directory: pypi_profile
-        run: uv sync --frozen
+        run: uv sync --locked --all-packages --all-extras
       - name: Build
-        working-directory: pypi_profile
-        run: uv build --no-sources
+        run: uv build --package pypi-profile --no-sources --out-dir dist
       - name: Verify tag, source, lockfile and builds agree
-        working-directory: pypi_profile
         env:
           TAG: ${{ github.event.release.tag_name }}
-        run: uvx --from keepachangelog-manager-fork==6.13.0 kaclm release-verify --tag "$TAG" --dist ../dist
+        run: uvx --from keepachangelog-manager-fork==6.14.0 kaclm --component pypi-profile release-verify --tag "$TAG" --dist dist
       - name: Validate distribution metadata
         run: uvx --from 'twine>=7' twine check --strict dist/*
       - uses: actions/upload-artifact@v7.0.2

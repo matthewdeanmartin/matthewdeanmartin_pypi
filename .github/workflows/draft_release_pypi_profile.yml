@@ -1,5 +1,5 @@
 ---
-name: Create pypi-profile Draft Release
+name: Create Draft Release
 concurrency: draft-release
 on:
   push:
@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   release:
-    name: Draft the merged, unpublished version
+    name: Draft merged, unpublished versions
     runs-on: ubuntu-latest
     permissions:
       contents: write # Create or update the draft release.
@@ -22,7 +22,9 @@ jobs:
         with:
           enable-cache: false
       - name: Create draft release
-        working-directory: pypi_profile
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: uvx --from keepachangelog-manager-fork==6.13.0 kaclm github-release --repository "$GITHUB_REPOSITORY" --pending-only
+        run: |
+          for component in pypi-profile matthewdeanmartin; do
+            uvx --from keepachangelog-manager-fork==6.14.0 kaclm --component "$component" github-release --repository "$GITHUB_REPOSITORY" --pending-only
+          done

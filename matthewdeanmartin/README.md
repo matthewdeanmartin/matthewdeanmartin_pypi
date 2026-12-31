@@ -1,17 +1,10 @@
 # matthewdeanmartin
 
-This is the missing pypi profile page for matthewdeanmartin.
+Matthew Martin’s package portfolio, public résumé, and signed identity claims.
 
-It solves the problem of pypi not having a way to signal your identity across the web other than the trusted publisher
-feature, which ties a build server to your ID. There is no known way to add a rel=me and you'd need to make updates to
-all of your packages to update identity information displayed in the README.md.
+[Browse Matthew Martin’s live PyPI profile](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/) · [Package portfolio](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/packages/) · [Résumé](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/resume/)
 
-This is the data package for pypi-profile, which uses signatures to substantiate claims that I control the
-matthewdeanmartin account and various profile pages across the web.
-
-[You can see the static one from here](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/).
-
-`pypi-profile` plugin — contributes Matthew Martin's PyPI profile data.
+[![Matthew Martin’s profile with links to 66 Python packages, six projects, work history, and identity verification.](https://raw.githubusercontent.com/matthewdeanmartin/matthewdeanmartin_pypi/main/docs/screenshots/static_site.png)](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/)
 
 ## Install
 

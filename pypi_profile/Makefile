@@ -202,7 +202,7 @@ dev-status:
 	@$(UV) run troml-dev-status validate .
 
 changelog-check:
-	@$(UV) run --frozen changelogmanager validate --strict
+	@$(UV) run --directory .. --frozen kaclm --component pypi-profile validate --strict
 
 gha-validate:
 	@"$(MAKE)" -C .. gha-validate

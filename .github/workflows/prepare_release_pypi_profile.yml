@@ -4,7 +4,7 @@
 # PR drafts a GitHub release for that commit; publishing the draft tags it and starts
 # the publish workflow. The tag therefore contains the version it names.
 ---
-name: Prepare pypi-profile Release
+name: Prepare Package Release
 
 concurrency:
   group: prepare-release
@@ -13,6 +13,11 @@ concurrency:
 on:
   workflow_dispatch:
     inputs:
+      component:
+        description: Package to release
+        type: choice
+        required: true
+        options: [matthewdeanmartin, pypi-profile]
       version:
         description: Version, or 'auto' for the unpublished or next version
         default: auto
@@ -24,6 +29,9 @@ on:
 
 permissions:
   contents: read
+
+env:
+  COMPONENT: ${{ inputs.component }}
 
 jobs:
   bump:
@@ -46,14 +54,13 @@ jobs:
       # --no-skip-ci: merging a [skip ci] commit would skip the draft release.
       - name: Bump version and push branch
         id: bump
-        working-directory: pypi_profile
         env:
           GITHUB_TOKEN: ${{ github.token }}
           VERSION: ${{ inputs.version }}
           ABANDON: ${{ inputs.allow_unpublished && '--allow-unpublished' || '' }}
         run: |
-          uvx --from keepachangelog-manager-fork==6.13.0 kaclm release-bump --version "$VERSION" --base main \
-            --check-pypi pypi-profile --no-skip-ci --github-output --yes ${ABANDON:+"$ABANDON"}
+          uvx --from keepachangelog-manager-fork==6.14.0 kaclm --component "$COMPONENT" release-bump --version "$VERSION" --base main \
+            --check-pypi "$COMPONENT" --no-skip-ci --github-output --yes ${ABANDON:+"$ABANDON"}
 
   check:
     name: Check
@@ -71,21 +78,17 @@ jobs:
         with:
           enable-cache: false
       - name: Install dependencies
-        working-directory: pypi_profile
-        run: uv sync --frozen
+        run: uv sync --locked --all-packages --all-extras
       - name: Build
-        working-directory: pypi_profile
-        run: uv build --no-sources
+        run: uv build --package "$COMPONENT" --no-sources --out-dir dist
       - name: Verify versions agree
-        working-directory: pypi_profile
         env:
           VERSION: ${{ needs.bump.outputs.version }}
-        run: uvx --from keepachangelog-manager-fork==6.13.0 kaclm release-verify --version "$VERSION" --dist ../dist
+        run: uvx --from keepachangelog-manager-fork==6.14.0 kaclm --component "$COMPONENT" release-verify --version "$VERSION" --dist dist
       - name: Validate distribution metadata
         run: uvx --from 'twine>=7' twine check --strict dist/*
       - name: Run quality gates
-        working-directory: pypi_profile
-        run: uv run --frozen make check-ci
+        run: uv run --locked make -C "${COMPONENT//-/_}" check-ci
 
   pull-request:
     name: Open pull request
@@ -105,13 +108,12 @@ jobs:
         with:
           enable-cache: false
       - name: Open release PR
-        working-directory: pypi_profile
         env:
           GITHUB_TOKEN: ${{ github.token }}
           BRANCH: ${{ needs.bump.outputs.branch }}
           VERSION: ${{ needs.bump.outputs.version }}
         run: |
-          uvx --from keepachangelog-manager-fork==6.13.0 kaclm github-pr --repository "$GITHUB_REPOSITORY" \
+          uvx --from keepachangelog-manager-fork==6.14.0 kaclm --component "$COMPONENT" github-pr --repository "$GITHUB_REPOSITORY" \
             --head "$BRANCH" --base main --no-skip-ci \
-            --title "chore: release pypi-profile $VERSION" \
+            --title "chore: release $COMPONENT $VERSION" \
             --body "Bumps to $VERSION; tests and builds passed in Prepare Release, so checks waiting for approval here are optional. After merging, publish the draft GitHub release to tag this version and upload it."

@@ -2,9 +2,24 @@
 
 from __future__ import annotations
 
+from importlib.metadata import PathDistribution
+from pathlib import Path
+
 import pytest
 
 from pypi_profile.loader import find_profile, find_resume, load_profile
+
+
+def test_find_profile_in_wheel_record(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Resolve a distribution whose data lives under its import package."""
+    info = tmp_path / "test_profile-1.0.dist-info"
+    info.mkdir()
+    profile = tmp_path / "example" / "pypi_profile.toml"
+    profile.parent.mkdir()
+    profile.touch()
+    (info / "RECORD").write_text("example/pypi_profile.toml,,\n", encoding="utf-8")
+    monkeypatch.setattr("pypi_profile.loader.meta.distribution", lambda name: PathDistribution(info))
+    assert find_profile("test-profile") == profile
 
 
 def test_load_profile_pyproject(tmp_path):

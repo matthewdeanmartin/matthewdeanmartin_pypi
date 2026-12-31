@@ -199,6 +199,7 @@ def map_json_resume(r: dict[str, Any]) -> dict[str, Any]:
                 "start_date": normalize_date(w.get("startDate", "")),
                 "end_date": normalize_date(w.get("endDate", "present")) or "present",
                 "summary": w.get("summary", ""),
+                "highlights": w.get("highlights", []),
             }
         )
 

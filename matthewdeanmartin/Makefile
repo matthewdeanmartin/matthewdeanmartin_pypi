@@ -198,7 +198,7 @@ gha-pin:
 gha-upgrade: gha-pin gha-validate
 
 publish-gha:
-	gh workflow run publish_matthewdeanmartin.yml --ref main
+	gh workflow run prepare_release_pypi_profile.yml --ref main -f component=matthewdeanmartin
 
 publish-check:
 	@$(UV) build

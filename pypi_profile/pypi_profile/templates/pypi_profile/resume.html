@@ -45,7 +45,7 @@
               {% endfor %}
             </div>
             {% if profile.packages | length > 5 %}
-              <p style="margin-top: 0.75rem;">
+              <p class="portfolio-more">
                 <a href="{{ _base }}/packages">View all {{ profile.packages | length }} packages →</a>
               </p>
             {% endif %}
@@ -60,7 +60,7 @@
               {% endfor %}
             </div>
             {% if profile.projects | length > 5 %}
-              <p style="margin-top: 0.75rem;">
+              <p class="portfolio-more">
                 <a href="{{ _base }}/projects">View all {{ profile.projects | length }} projects →</a>
               </p>
             {% endif %}

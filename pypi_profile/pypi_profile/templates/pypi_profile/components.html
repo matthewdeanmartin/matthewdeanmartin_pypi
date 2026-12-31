@@ -91,7 +91,7 @@
         <p>{{ pkg.summary }}</p>
       {% endif %}
       {% if publishers %}
-        <p class="file-card__meta" style="margin-top:0.5rem;">
+        <p class="file-card__meta publisher-meta">
           {% for pub in publishers %}
             <span title="{{ pub.kind }} · {{ pub.workflow }}{% if pub.environment %} · {{ pub.environment }}{% endif %}">
               built by
@@ -196,26 +196,20 @@
 {# Hiring availability panel — maps to package classifiers #}
 {% macro hiring_panel(hiring) -%}
   <ul class="vertical-tabs__list">
-    {% if hiring.open_to_work %}
-      <li>{{ feedback.status_badge("Open to work", tone="good") }}</li>
+    {% if hiring.open_to_work_since %}
+      <li>{{ feedback.status_badge("Open to work since " ~ hiring.open_to_work_since, tone="good") }}</li>
     {% endif %}
-    {% if hiring.employment %}
-      <li>{{ feedback.badge("Employment") }}</li>
-    {% endif %}
-    {% if hiring.contracting %}
-      <li>{{ feedback.badge("Contracting") }}</li>
-    {% endif %}
-    {% if hiring.consulting %}
-      <li>{{ feedback.badge("Consulting") }}</li>
-    {% endif %}
+    {% for detail in hiring.employment_types + hiring.work_model + hiring.jurisdiction %}
+      <li>{{ feedback.badge(detail) }}</li>
+    {% endfor %}
     {% if hiring.speaking %}
       <li>{{ feedback.badge("Speaking") }}</li>
     {% endif %}
     {% if hiring.sponsorship %}
       <li>{{ feedback.badge("Sponsorship") }}</li>
     {% endif %}
-    {% if not (hiring.open_to_work or hiring.employment or hiring.contracting or hiring.consulting or hiring.speaking or hiring.sponsorship) %}
-      <li>{{ feedback.badge("Not currently available") }}</li>
+    {% if not (hiring.open_to_work_since or hiring.employment_types or hiring.work_model or hiring.jurisdiction or hiring.speaking or hiring.sponsorship) %}
+      <li>{{ feedback.badge("Availability not specified") }}</li>
     {% endif %}
   </ul>
 {%- endmacro %}
@@ -228,6 +222,11 @@
   <div class="release-timeline__package">
     <p><strong>{{ entry.title }}</strong> at {{ entry.organization }}</p>
     {% if entry.summary %}<p>{{ entry.summary }}</p>{% endif %}
+    {% if entry.highlights %}
+      <details><summary>Work highlights <span class="sr-only">at {{ entry.organization }}</span></summary>
+        <ul>{% for highlight in entry.highlights %}<li>{{ highlight }}</li>{% endfor %}</ul>
+      </details>
+    {% endif %}
   </div>
 {%- endmacro %}
 

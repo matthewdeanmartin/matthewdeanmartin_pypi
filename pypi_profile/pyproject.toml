@@ -32,7 +32,8 @@ dependencies = [
     "py-minisign>=0.13.2",
     "schema-resume-validator>=1.1.0",
     # direct imports
-    "starlette>=0.37.2",
+    "starlette>=1.11.2",
+    "httpx2>=2.0.0",
     "cryptography>=41.0.0",
     # missing lower bounds
 #    "wcwidth>=0.3.5", # prompt toolkit
@@ -93,7 +94,7 @@ dev = [
     "black>=26.0.0",
     "isort>=6.0.0",
     "jiggle-version>=2.1.0",
-    "keepachangelog-manager-fork==6.13.0",
+    "keepachangelog-manager-fork==6.14.0",
     "codespell>=2.4.1",
     "mdformat>=1.0.0",
     "metametameta>=0.1.5",
@@ -139,19 +140,6 @@ dev = [
 
 [tool.uv]
 default-groups = ["dev"]
-
-[tool.changelogmanager.versioning]
-scheme = "semver"
-
-[tool.changelogmanager.validation]
-enforce_preamble = true
-format = "auto"
-
-[[tool.changelogmanager.components]]
-name = "default"
-changelog = "CHANGELOG.md"
-tag_template = "pypi-profile-v{version}"
-version_files = ["pyproject.toml", "pypi_profile/__about__.py"]
 
 [tool.check-wheel-contents]
 package = ["pypi_profile"]

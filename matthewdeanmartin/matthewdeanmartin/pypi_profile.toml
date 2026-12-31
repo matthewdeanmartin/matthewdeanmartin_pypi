@@ -1,15 +1,15 @@
 [profile]
 kind = "individual"
 display_name = "Matthew Dean Martin"
-summary = "Python developer and open-source maintainer. Author of 50+ packages on PyPI covering packaging, code quality, and developer utilities. Available for consulting and contracting work."
+summary = "Architect, DevOps specialist, developer of cloud native applications in Python and TypeScript."
 
 [identity]
 legal_name = "Matthew Dean Martin"
 display_name = "Matthew Dean Martin"
 pypi_username = "matthewdeanmartin"
 pronouns = ""
-timezone = "UTC"
-location = "Virginia, US"
+timezone = "America/New_York"
+location = "Herndon, Virginia, US"
 
 [[humans]]
 id = "matthewdeanmartin"
@@ -48,7 +48,7 @@ visibility = "public"
 name = "ai-shell"
 role = "owner"
 state = "active"
-summary = "Filesystem Shell interface that an OpenAI Assitant can use as a tool."
+summary = "Safer, sandboxed token-aware filesystem tools for LLM agents."
 url = "https://pypi.org/project/ai-shell/"
 
 [[packages]]
@@ -83,14 +83,14 @@ url = "https://pypi.org/project/bitrab/"
 name = "bug-trail"
 role = "owner"
 state = "active"
-summary = "Local static html error logger to use while developing python code."
+summary = "Local FastAPI web server for viewing bug_trail error logs while developing python code."
 url = "https://pypi.org/project/bug-trail/"
 
 [[packages]]
 name = "bug-trail-core"
 role = "owner"
 state = "active"
-summary = "Local static html error logger to use while developing python code."
+summary = "Core library for bug-trail error logging."
 url = "https://pypi.org/project/bug-trail-core/"
 
 [[packages]]
@@ -120,6 +120,13 @@ role = "owner"
 state = "active"
 summary = "Line editor, edlin clone with many improvements"
 url = "https://pypi.org/project/dedlin/"
+
+[[packages]]
+name = "do-i-need-to-upgrade"
+role = "owner"
+state = "active"
+summary = "Drop-in application self-upgrade checker and vulnerability auditor"
+url = "https://pypi.org/project/do-i-need-to-upgrade/"
 
 [[packages]]
 name = "dont-be-lazy"
@@ -153,8 +160,15 @@ url = "https://pypi.org/project/ftplib-gui/"
 name = "git-mirror"
 role = "owner"
 state = "active"
-summary = "Make your local git repos look like github or gitlab."
+summary = "Batch git operations across a folder of GitHub repositories. See readme for how this differs from the many other multi-repo tools."
 url = "https://pypi.org/project/git-mirror/"
+
+[[packages]]
+name = "gui4aws"
+role = "owner"
+state = "active"
+summary = "Tkinter GUI for AWS"
+url = "https://pypi.org/project/gui4aws/"
 
 [[packages]]
 name = "hermetic-seal"
@@ -190,6 +204,13 @@ role = "owner"
 state = "active"
 summary = "Python package allowing you to manage your CHANGELOG.md files"
 url = "https://pypi.org/project/keepachangelog-manager-fork/"
+
+[[packages]]
+name = "keynest"
+role = "owner"
+state = "active"
+summary = "Developer secret workbench: a pure-Python keystore with GUI and CLI for OS keyring and AWS Secrets Manager"
+url = "https://pypi.org/project/keynest/"
 
 [[packages]]
 name = "lights-off"
@@ -241,11 +262,32 @@ summary = "A personal Mastodon reader and blog management tool"
 url = "https://pypi.org/project/mastodon-is-my-blog/"
 
 [[packages]]
+name = "mastodon-mock"
+role = "owner"
+state = "active"
+summary = "Stateful in-memory/SQLite mock of the Mastodon REST API for testing Mastodon clients"
+url = "https://pypi.org/project/mastodon-mock/"
+
+[[packages]]
+name = "matthewdeanmartin"
+role = "owner"
+state = "active"
+summary = "PyPI profile data and plugin for pypi-profile — Matthew Martin's packages."
+url = "https://pypi.org/project/matthewdeanmartin/"
+
+[[packages]]
 name = "metametameta"
 role = "owner"
 state = "active"
 summary = "Generate __about__.py with dunder meta."
 url = "https://pypi.org/project/metametameta/"
+
+[[packages]]
+name = "naive-backlink"
+role = "owner"
+state = "active"
+summary = "A naive backlink checker for non-cryptographic identity linking."
+url = "https://pypi.org/project/naive-backlink/"
 
 [[packages]]
 name = "navio-builder-win"
@@ -258,7 +300,7 @@ url = "https://pypi.org/project/navio-builder-win/"
 name = "openmock"
 role = "owner"
 state = "active"
-summary = "Python OpenSearch Mock for test purposes"
+summary = "Stateful in-memory OpenSearch mock for testing synchronous and asynchronous Python code"
 url = "https://pypi.org/project/openmock/"
 
 [[packages]]
@@ -269,17 +311,31 @@ summary = "PATH backup, restore, and repair tool"
 url = "https://pypi.org/project/pathkeeper/"
 
 [[packages]]
+name = "pftw"
+role = "owner"
+state = "active"
+summary = "Install official Python on Windows without the Store, MSI or Python Install Manager"
+url = "https://pypi.org/project/pftw/"
+
+[[packages]]
+name = "pip-ui-tkinter"
+role = "owner"
+state = "active"
+summary = "Tkinter desktop GUI for Python packaging tools with command previews and safety controls"
+url = "https://pypi.org/project/pip-ui-tkinter/"
+
+[[packages]]
 name = "pyanide"
 role = "owner"
 state = "active"
-summary = "Tools for killing processes and keeping them dead."
+summary = "Kill processes, find out what brings them back, and make them stay dead. Command line and desktop app."
 url = "https://pypi.org/project/pyanide/"
 
 [[packages]]
 name = "pycodetags"
 role = "owner"
 state = "active"
-summary = "TODOs in source code as a first class construct, follows PEP350"
+summary = "Structured code tags with explicit TDG and extended PEP-350 schemas"
 url = "https://pypi.org/project/pycodetags/"
 
 [[packages]]
@@ -300,14 +356,14 @@ url = "https://pypi.org/project/pydoc-fork/"
 name = "pypi-librarian"
 role = "owner"
 state = "active"
-summary = "Pypi metadata client. Client for metadata related API endpoints for Pypi."
+summary = "A polite client for PyPI: metadata, files, changes, owners and search, now that most of XML-RPC is gone."
 url = "https://pypi.org/project/pypi-librarian/"
 
 [[packages]]
 name = "pypi-profile"
 role = "owner"
 state = "active"
-summary = "The missing PyPI profile page. pipx-installable, plugin-extensible. Not associated with PSF."
+summary = "The missing PyPI(tm) profile page — link your profile with signatures. Not associated with PSF."
 url = "https://pypi.org/project/pypi-profile/"
 
 [[packages]]
@@ -335,15 +391,22 @@ url = "https://pypi.org/project/raypack/"
 name = "rmarc"
 role = "owner"
 state = "active"
-summary = "Pymarc compatible reimplementation in Rust."
+summary = "A pymarc-compatible MARC21 record library with optional Rust acceleration."
 url = "https://pypi.org/project/rmarc/"
 
 [[packages]]
 name = "safari-writer"
 role = "owner"
 state = "active"
-summary = "A UI-compatible clone of AtariWriter, built with Textual"
+summary = "A retro word processor for the terminal, inspired by AtariWriter, with a Mastodon client, card file, file manager and other companion tools"
 url = "https://pypi.org/project/safari-writer/"
+
+[[packages]]
+name = "safe-whale"
+role = "owner"
+state = "active"
+summary = "Run Python CLI tools safely in Docker containers — as easy as pipx"
+url = "https://pypi.org/project/safe-whale/"
 
 [[packages]]
 name = "skip-trace"
@@ -388,6 +451,13 @@ summary = "Generate simple tables in terminals from a nested list of strings. Fo
 url = "https://pypi.org/project/terminaltables3/"
 
 [[packages]]
+name = "tkstatistics"
+role = "owner"
+state = "active"
+summary = "Statistics Application using only the Python Standard Library."
+url = "https://pypi.org/project/tkstatistics/"
+
+[[packages]]
 name = "totalhelp"
 role = "owner"
 state = "active"
@@ -405,14 +475,14 @@ url = "https://pypi.org/project/troml-dev-status/"
 name = "tuochat"
 role = "owner"
 state = "active"
-summary = "Nonagentic coding client for GitLab Duo"
+summary = "Careful, non-agentic AI chat client for programmers, for OpenRouter and GitLab(tm) Duo"
 url = "https://pypi.org/project/tuochat/"
 
 [[packages]]
 name = "untruncate-json"
 role = "owner"
 state = "active"
-summary = "Cleans up truncated json files."
+summary = "Make truncated json valid again by adding missing closing characters."
 url = "https://pypi.org/project/untruncate-json/"
 
 [[packages]]
@@ -433,92 +503,121 @@ url = "https://pypi.org/project/whats-that-code/"
 name = "xkcd-random-four"
 role = "owner"
 state = "active"
-summary = "Drop in replacement for random that always returns 4 or 4/6"
+summary = "Drop in replacment for random that always returns 4 or 4/6"
 url = "https://pypi.org/project/xkcd-random-four/"
 
+[[projects]]
+name = "Ghost in the Lenovo"
+url = "https://github.com/matthewdeanmartin/ghost"
+role = "creator"
+state = "unknown"
+summary = "AI generated app that uses a local model to execute monitoring and runbooks on a single-computer. This site-reliability agent is used to take action on problems like restarting docker desktop"
+
+[[projects]]
+name = "ai_shell"
+url = "https://github.com/matthewdeanmartin/ai_shell"
+role = "creator"
+state = "unknown"
+summary = "Partially handwritten python code to create a Claude Code coding agent a few years before it was viable. Worked for contrived bug fixes."
+
+[[projects]]
+name = "paipi"
+url = "https://github.com/matthewdeanmartin/paipi"
+role = "creator"
+state = "unknown"
+summary = "AI generated project to demonstrate RAG. Allows for searching for python packages and generating the ones that don’t exist."
+
+[[projects]]
+name = "Dedlin"
+url = "https://github.com/matthewdeanmartin/dedlin/tree/last_code_before_ai"
+role = "creator"
+state = "unknown"
+summary = "Python text editor simular to edlin. Written to see if it would make for a good interview question."
+
+[[projects]]
+name = "jiggle_version"
+url = "https://github.com/matthewdeanmartin/jiggle_version/tree/last_code_before_ai"
+role = "creator"
+state = "unknown"
+summary = "Python version number management and synchronization tool."
+
+[[projects]]
+name = "Toki pona parser"
+url = "https://github.com/matthewdeanmartin/tokipona.parser/tree/last_code_before_ai"
+role = "creator"
+state = "unknown"
+summary = "Natural language parser in C#/.NET using mostly order of operator precedence to parse an artificial language. Useful for spell, grammar check, syntax highlighting and linguistic gloss creation."
+
 [[work_experience]]
-organization = "Booz Allen Hamilton"
+organization = "Booz Allen"
 title = "DevOps Engineer"
 start_date = "2025-02"
 end_date = "present"
-summary = "Wrote infrastructure as code for a federal financial institution using Typescript CDK, Gitlab, and Bash, including unit, integration and snapshot tests. Python serverless application development using Lambda, SQS, SNS, S3, Eventbridge, and DynamoDB. Created and maintained deployment pipelines integrating Angular, Java, and Python applications with AWS services deployed to ECS. Established quality gates to shift-left problem detection. Also participated in a short project using AWS Glue."
+summary = "Wrote TypeScript CDK to deploy AWS Cloud infrastructure for a payments application."
+highlights = ["Maintained GitLab pipelines for automated deployment using Bash, YAML and Docker. My pipelines ran unattended and caught code quality problems early.", "Created and maintained deployment pipelines in GitLab to comply with the organization’s change controls. Established and implemented quality gates to shift-left problem detection to earlier in the development lifecycle.", "Wrote GitLab pipelines to integrate Angular, Java, Python, PostgreSQL applications with AWS cloud services and deployed them to ECS.", "Wrote infrastructure as code for a federal financial institution using TypeScript CDK, GitLab, Bash, including unit, integration and snapshot tests. Tests found unexpected changes, bugs, and security issues.", "Wrote serverless parts of a data transfer application with Lambda compute orchestrated with EventBridge and SQS queues.", "Worked with the client to architect AWS serverless application. Developed it using Python Lambdas, SQS, SNS, S3, EventBridge, DynamoDB. Features chosen to guarantee run to completion, with retries and failure alerts.", "Supported a CloudWatch Alerts application which alerted the Site Reliability team of issues. Wrote scripts to support site reliability run books for event remediation, for payment failures or accounting file transmission failures.", "Handwrote code in an environment that banned LLM code generation until recently.", "Used Claude Code and Duo for AI coding in a variety of workflows to deliver much more code without a reduction in quality.", "Responsible for ongoing cybersecurity scanning and response for the team’s applications."]
 
 [[work_experience]]
-organization = "Apex Systems (Capital One)"
-title = "AWS Cloud Developer"
-start_date = "2024-11"
-end_date = "2024-12"
-summary = "Worked at Capital One in McLean as part of a larger team doing AWS Cybersecurity. Python development with Cloud Custodian, internal tools, boto3 and most AWS services. Incidental Bash development. Laid off for budget reasons after landing several merge requests."
-
-[[work_experience]]
-organization = "ARETUM"
-title = "Technical Lead and Python Developer"
+organization = "Artemis Consulting"
+title = "Python and AWS Cloud Developer"
 start_date = "2019-09"
-end_date = "2024-09"
-summary = "Technical lead for a Python-based search engine for legal documents at the Library of Congress, USCO (formerly Artemis Consulting, renamed Aretum in 2024). Wrote, refactored and upgraded three microservices, two ETL processes, and several AWS Lambdas for search, emailing, and bookmarking. Selected AWS services and wrote Terraform. Led a team in a cloud-native application using SAFe-style Agile with 3-month PI planning and 3-week sprints. Managed full Federal SDLC including A&A, ATO, POAMs, and Change Requests. Participated in technical interviewing, onboarding, mentoring, and PIPs."
+end_date = "2024-10"
+summary = "Wrote backend Python code for US Copyright Office for OpenAPI microservices support copyright search."
+highlights = ["Wrote AWS cloud native microservices hosted in ECS, with API Gateway, SQS, AWS Lambda and Elasticsearch integrations.", "Wrote Python microservices hosted in ECS. Wrote GitLab build scripts that deployed all artifacts to ECR. Wrote Terraform code to deploy all other parts of application.", "I wrote the Angular build script and unit tests, using a variety of front end testing methodologies, including test harness, snapshot, end-to-end. Participated in some front end tickets.", "Did release management and implementation. I worked as a team to get major and emergency releases approved by the Change Control Board.", "Worked with project manager to obtain Authority to Operate (ATO), safely and with minimal disruption to customers.", "Supported code and configuration for OAuth and JWT integration with microservices. Also integrated our applications into Keycloak and Login.gov.", "Did unit testing with pytest. Also used LocalStack/Moto, load testing, end-to-end testing.", "Used Locust and Python to load and performance test microservices.", "Maintained good relationships with the client. Participated and complied with all areas of Agile Scrum and SAFe software methodology.", "Made architectural decisions, including AWS service choice, messaging strategy, scaling and reliability strategies.", "Created diagrams and ensured that architectural decisions were compatible with other applications, compliant with FedRAMP restrictions and suitable for long-term use in the Federal Government.", "Wrote Python for microservices, TypeScript for frontend, GitLab build scripts, Terraform code for AWS infrastructure, OpenSearch/Elasticsearch, DynamoDB, Redis and PostgreSQL for persistence.", "Led technical team to deliver the Public Record copyright search engine to production, starting from a greenfield application.", "Supervised software developers, a tester and a business analyst. Conducted technical interviews, wrote tickets, set quality standards, filled skill gaps, retained core dev team for five years.", "Supervised a small team of software developers. I was responsible for mentoring, onboarding, interviewing and developer workstation setup.", "Wrote Python ETL running in ECS for long-running tasks. Worked with Athena for ad hoc queries. Worked with AWS Glue for proof of concept of Oracle to PostgreSQL data import."]
 
 [[work_experience]]
-organization = "ASRC Federal"
+organization = "ASRC"
 title = "Systems Architect"
 start_date = "2019-03"
 end_date = "2019-09"
-summary = "Support contract for USPTO. Worked with the Architecture Division to introduce new technologies. Proof of concepts for Docker, Kubernetes, Jenkins, Azure LUIS chatbot, UIPath RPA, and Xibo kiosk application on EC2."
+summary = "US Patent & Trademark Office (USPTO): Proofs of concept for Docker, UiPath RPA, chatbots."
+highlights = ["Researched and provided advice on technology choice for dockerization, movement to the cloud and container orchestration with Red Hat OpenShift/Kubernetes.", "Setup Xibo kiosk proof of concept in AWS EC2 to display employee outreach information in hallways. Wrote Azure chatbot proof of concept for use in server operation and problem remediation."]
 
 [[work_experience]]
-organization = "BCW Global"
-title = "Senior Development Engineer"
-start_date = "2016-07"
+organization = "Burson Marsteller"
+title = "Software Developer"
+start_date = "2016-06"
 end_date = "2019-03"
-summary = "Supervised team, wrote code, managed build server and AWS infrastructure for 30-60 servers. Maintained and created machine learning models with scikit-learn (random forest). Used pandas for data processing. Evaluated and migrated architecture components (SQS to Redis, Celery to Step Functions). Wrote infrastructure as code with Ansible. Built comprehensive bash/python build scripts. Split monolith into five components including two microservices using Swagger REST APIs on Docker. Managed Ubuntu and CentOS/RHEL servers. (Company formerly Burson-Marsteller.)"
+summary = "Did maintenance development for AWS cloud native applications."
+highlights = ["Fixed bugs for existing Angular and Django application to fix performance problems.", "Maintenance development on legacy marketing and public relations analytics applications.", "Managed AWS bill and cut AWS spending by scaling down and finding jobs that were consuming excessive compute.", "Configured AWS VPC, subnets, VPC peering and security groups to secure applications and keep them safe from security vulnerabilities.", "To avoid manual building of servers, used Packer, Docker, Vagrant, Ansible and other Infrastructure-as-Code patterns.", "Wrote code for serverless data collection job manager with Step Functions, AWS Lambdas to avoid long-term server maintenance and costs.", "Linux server administration for end-to-end problem handling in AWS EC2 machines to fix server stability.", "Supervised a small team of software developers in two cities.", "Maintained pre-existing machine learning models and wrote new machine learning models with Scikit-learn, random forest models in particular. Used pandas for data processing. I also did new development including Scikit-learn modeling and social media reports.", "Split our monolith application into five components, two microservices using Swagger REST APIs running on Docker. Having simplified the “Big Ball of Mud,” development could safely resume."]
 
 [[work_experience]]
 organization = "Fors Marsh"
-title = "Senior Software Engineer I"
-start_date = "2015-01"
-end_date = "2016-06"
-summary = "Python application development for a NIST contract: maintained a Python 3 GUI application for a password research study, refactored and put under automated unit tests, created an internal library over TKInter, and produced a packaged application runnable without a pre-existing Python runtime. Also .NET development for Veterans Administration: entity framework auth store, WIF SSO, ASP.NET WebAPI, WCF services with async Task library, TFS automated build pipeline."
-
-[[work_experience]]
-organization = "Benten Technologies, Inc."
-title = "Senior .NET Developer"
+title = "Senior Software Engineer"
 start_date = "2014-07"
-end_date = "2014-12"
-summary = "Staffing agency placement at Fors Marsh. Contract converted to direct employment at Fors Marsh."
+end_date = "2016-06"
+summary = "Supported contracts for NIST and Veterans Affairs, .NET and Python."
+highlights = ["Supported AD FS authentication server integration for microservices.", "Wrote HTML, CSS, JavaScript for a resume submission application for VA recruitment.", "Used C#, SQL Server, .NET to create data import processes for NIST survey data.", "Made interactive survey software in Python reliable and deployable to end-user machines.", "Migrated websites to HTML5 and from JavaScript to TypeScript. This found bugs and reduced future maintenance costs.", "I established an end-to-end automated TFS build, customized for NUnit tests. Wrote PowerShell scripts to automate certain build tasks and deployment tasks."]
 
 [[work_experience]]
-organization = "CACI International Inc"
-title = "JavaScript and C# Software Developer III"
-start_date = "2013-02"
-end_date = "2014-07"
-summary = "Application development and maintenance for a budgeting application at the Pentagon (Secret Clearance required). Migrated UI from Oracle Forms to ASP.NET WebForms/MVC/SPA with Oracle/PL-SQL backend. Improved response times from 10-15 seconds to near-instant. Also fixed severe Word document generation performance: solved multi-threading races and deadlocks using Parallel Task Library and WCF, reducing overnight failures to 3-5 minute runs despite 50x more workload."
-
-[[work_experience]]
-organization = "AboutWeb, LLC"
-title = "JavaScript and C# Software Developer III"
+organization = "CACI"
+title = "Software Developer"
 start_date = "2012-08"
-end_date = "2013-02"
-summary = "Staffing agency placement at CACI. Contract converted to direct employment at CACI."
+end_date = "2014-07"
+summary = "DoD at the Pentagon: JavaScript, ASP.NET/C#, Oracle application development."
+highlights = ["Maintenance developer for a JavaScript, Telerik and ASP.NET hybrid front end.", "Solved speed, reliability problems with a backend application that generated budget documents."]
 
 [[work_experience]]
 organization = "Procentrix"
 title = "Senior Consultant"
 start_date = "2008-05"
 end_date = "2012-08"
-summary = "Application and maintenance development for TSA. Full-stack .NET maintenance on a line-of-business application upgraded from .NET 1.1 to 3.5. Set up a complete continuous integration system evolving from VSS/Luntbuild to Subversion/TeamCity. Lead developer on a 3-person team moving ~15 releases through TSA's SDLC. Refactored a .NET/LLBGen travel scheduler for reuse by a new department. Extracted data to a star schema for SQL Server Analysis Services cubes. Created a SharePoint proof-of-concept web part. Reduced logged errors from hundreds/day to several/week via automated tests."
+summary = "I maintained a C#, ASP.NET and SQL Server application for TSA to track investigation cases."
 
 [[work_experience]]
-organization = "Engility (formerly Dynamics Research Corporation)"
-title = "Software Developer III"
+organization = "DRC"
+title = "DBA/Software Developer III"
 start_date = "2005-05"
 end_date = "2008-05"
-summary = "DBA and application maintenance for USAF. Migrated ASP Classic application to ASP.NET 2.0, including a 508-accessible interface. Wrote a web-based data interface tool between Oracle scheduling and SQL Server for a simulation model. Upgraded all DTS packages to SSIS. Wrote TSQL for new metrics. Automated SQL Server backup scripts. Created prototype SSAS cubes with MDX."
+summary = "Supported contracts for USAF and NARA: SQL DBA and C#/ASP.NET development for various simulation and aircraft maintenance applications."
+highlights = ["Did SQL Server DBA tasks as well as application development in C#, ASP, ASP.NET.", "Wrote T-SQL to support automated backups. Performed security hardening. Used scheduled events for monitoring and alerts by email.", "Supported SQL DTS and SSIS data transfer products for moving data between systems."]
 
 [[work_experience]]
 organization = "Prince William County"
 title = "Systems Developer I"
 start_date = "1998-10"
 end_date = "2005-05"
-summary = "Application support and development for the county tax office. Maintenance on a closed-source client-server tax application with report writing (mailing tens of thousands of tax bills) and SQL Server interop via triggers and stored procedures. Built a large integrated tax billing application using MS Access, XML, SQL Server, and custom unit tests. Wrote numerous TSQL procedures, DTS, MS-Access, and custom import/export packages for interfaces with banks and other government agencies. Data quality analysis using MS-Access cross-tabs on a Visual FoxPro system."
+summary = "Application support for COTS tax application and development of supplementary applications for Microsoft Access."
+highlights = ["Did database development and management with SQL Server for support of accounting reports and tax bill generation. Wrote SQL queries and SQL stored procedures for finding data quality problems before they reached tax bills."]
 
 [hiring]
 open_to_work_since = ""

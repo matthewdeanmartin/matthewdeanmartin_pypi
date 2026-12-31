@@ -151,7 +151,7 @@ def build_app(
     profile_package: str = "",
     static_mode: bool = False,
     base_url: str = "",
-    hub_base: str = "",
+    hub_base: str | None = None,
     include_hub: bool = False,
 ) -> FastAPI:
     """Construct the FastAPI application for a loaded profile."""
@@ -184,9 +184,17 @@ def build_app(
         tmpl = env.get_template(template_name)
         context.setdefault("static_mode", static_mode)
         context.setdefault("base_url", static_base)
-        context.setdefault("hub_base", hub_base)
+        context.setdefault("hub_base", hub_base or "")
+        context["show_hub"] = include_hub or hub_base is not None
+        policy = (
+            "default-src 'none'; base-uri 'none'; form-action 'self'; script-src 'self'; "
+            "style-src 'self'; img-src 'self'; font-src 'self'"
+        )
+        if template_name == "pypi_profile/verification.html":
+            policy += "; connect-src 'self' https://raw.githubusercontent.com"
+        context["content_policy"] = policy
         html = tmpl.render(**context)
-        return HTMLResponse(html)
+        return HTMLResponse(html, headers={"Content-Security-Policy": policy + "; frame-ancestors 'none'"})
 
     app.mount(
         "/static/pypi_ds",

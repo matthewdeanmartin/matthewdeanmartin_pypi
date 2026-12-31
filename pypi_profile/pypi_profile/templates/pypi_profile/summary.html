@@ -7,20 +7,33 @@
 {% block profile_title %}{{ profile.profile.display_name or profile.identity.display_name }}{% endblock %}
 
 {% block content %}
-  {{ pc.profile_header(profile) }}
-
-  {% call layout.horizontal_section("horizontal-section--grey horizontal-section--thin") %}
-    <div class="package-summary">
-      <p class="package-summary__text">{{ profile.profile.summary }}</p>
+  <section class="profile-intro">
+    <div class="site-container intro-layout">
+      <div>
+        {% if profile.identity.pypi_username %}
+          <a class="profile-account" href="https://pypi.org/user/{{ profile.identity.pypi_username }}/">@{{ profile.identity.pypi_username }}</a>
+        {% endif %}
+        <h1>{{ profile.profile.display_name or profile.identity.display_name }}</h1>
+        <p class="profile-intro__summary">{{ profile.profile.summary }}</p>
+        {% if profile.identity.location %}<p class="profile-location">{{ profile.identity.location }}</p>{% endif %}
+      </div>
+      <nav class="profile-index" aria-label="Explore profile">
+        {% for route, label, items in [("packages", "PyPI packages", profile.packages),
+                                      ("projects", "Projects", profile.projects),
+                                      ("resume", "Roles on the résumé", profile.work_experience)] %}
+          {% if items %}<a href="{{ _base }}/{{ route }}"><strong>{{ items | length }}</strong>
+            <span>{{ label }}</span><span aria-hidden="true">↗</span></a>{% endif %}
+        {% endfor %}
+      </nav>
     </div>
-  {% endcall %}
+  </section>
 
   {% call layout.horizontal_section() %}
     <div class="project-layout">
 
       <aside class="project-layout__navigation">
         {{ navigation.vertical_tabs([
-          {"id": "overview", "label": "Overview", "href": "#overview"},
+          {"id": "overview", "label": "Overview", "href": _base ~ "/"},
           {"id": "packages", "label": "Packages", "href": _base ~ "/packages"},
           {"id": "projects", "label": "Projects", "href": _base ~ "/projects"},
           {"id": "resume", "label": "Resume", "href": _base ~ "/resume"},
@@ -32,23 +45,8 @@
       </aside>
 
       <div class="project-layout__content">
-        {% call layout.card("About", "project-panel") %}
-          <div id="overview">
-            <p class="lede-paragraph">{{ profile.profile.summary }}</p>
-            {% if profile.identity.pypi_username %}
-              <p>PyPI username: <strong>{{ profile.identity.pypi_username }}</strong></p>
-            {% endif %}
-            {% if profile.identity.timezone %}
-              <p>Timezone: {{ profile.identity.timezone }}</p>
-            {% endif %}
-            {% if profile.identity.pronouns %}
-              <p>Pronouns: {{ profile.identity.pronouns }}</p>
-            {% endif %}
-          </div>
-        {% endcall %}
-
         {% if profile.packages %}
-          {% call layout.card("Packages", "project-panel") %}
+          {% call layout.card("Package portfolio", "project-panel") %}
             <div class="file-list">
               {% for pkg in profile.packages[:6] %}
                 {{ pc.package_card(pkg) }}

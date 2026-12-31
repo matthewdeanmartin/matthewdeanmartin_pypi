@@ -1,11 +1,10 @@
 # pypi-profile
 
-Pypi lacks a profile or a way to tie your identity to anything outside of pypi, other than a build server, via trusted
-publishing.
+Publish a browsable profile for a PyPI account with a résumé, package portfolio, and verifiable links to other accounts.
 
-`pypi-profile` is a tool for uses a `pypi_profile.toml` file to track signatures that can be verified at other websites.
+[Browse Matthew Martin’s live PyPI profile](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/) · [Package portfolio](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/packages/) · [Résumé](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/resume/)
 
-It supports other use cases, such as resume display, contact info, package lists, and successor information.
+[![Matthew Martin’s profile with links to 66 Python packages, six projects, work history, and identity verification.](https://raw.githubusercontent.com/matthewdeanmartin/matthewdeanmartin_pypi/main/docs/screenshots/static_site.png)](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/)
 
 ## What the package does
 

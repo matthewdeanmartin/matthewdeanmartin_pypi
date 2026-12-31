@@ -33,14 +33,14 @@
               <img alt="{{ brand_name }}" src="{{ asset_base }}/images/logo-small.svg">
             </a>
           </div>
-          {{ forms.search_form(
+          {% if search_action %}{{ forms.search_form(
             field_id="site-search",
             action=search_action,
             query=search_query,
             placeholder=search_placeholder,
             label="Search packages",
             variant="primary"
-          ) }}
+          ) }}{% endif %}
         </div>
         <div class="header-navigation">
           {{ navigation.horizontal_menu(nav_items, aria_label="Primary navigation", light=True, tall=True) }}

@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Refreshed the public résumé, project links, and PyPI portfolio from the December 2026 public master and PyPI account.
+- Added a linked live demo and screenshot to the PyPI description.
 - Python 3.14 and 3.15 support.
 - Skip trace support
 
@@ -33,5 +35,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Table of contents support
 - Installed profile packages support
 
-[0.1.0]: https://github.com/matthewdeanmartin/matthewdeanmartin_pypi/releases/tag/v0.1.0
-[unreleased]: https://github.com/matthewdeanmartin/matthewdeanmartin_pypi/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/matthewdeanmartin/matthewdeanmartin_pypi/tree/e8b0dd41eafdefeccba6f95cda28abe23130bca9
+[unreleased]: https://github.com/matthewdeanmartin/matthewdeanmartin_pypi/compare/e8b0dd41eafdefeccba6f95cda28abe23130bca9...HEAD

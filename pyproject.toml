@@ -19,3 +19,24 @@ universal = true
 
 [tool.ruff.lint]
 ignore = ["RUF100"]  # unused noqa differs across Python versions
+
+[tool.changelogmanager.versioning]
+scheme = "semver"
+
+[tool.changelogmanager.validation]
+enforce_preamble = true
+format = "auto"
+
+[[tool.changelogmanager.components]]
+name = "pypi-profile"
+changelog = "pypi_profile/CHANGELOG.md"
+match = ["pypi_profile/**"]
+version_files = ["pypi_profile/pyproject.toml", "pypi_profile/pypi_profile/__about__.py"]
+tag_template = "pypi-profile-v{version}"
+
+[[tool.changelogmanager.components]]
+name = "matthewdeanmartin"
+changelog = "matthewdeanmartin/CHANGELOG.md"
+match = ["matthewdeanmartin/**"]
+version_files = ["matthewdeanmartin/pyproject.toml", "matthewdeanmartin/matthewdeanmartin/__about__.py"]
+tag_template = "matthewdeanmartin-v{version}"

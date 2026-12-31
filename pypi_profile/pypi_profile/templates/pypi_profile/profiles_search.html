@@ -8,13 +8,13 @@
 {% block content %}
   {% call layout.horizontal_section("horizontal-section--grey horizontal-section--thin") %}
     <div class="package-summary">
-      <form method="get" action="{{ _base }}/profiles/search" style="display:flex;gap:0.5rem;align-items:center;">
+      <form method="get" action="{{ _base }}/profiles/search" class="profile-search">
         <input
           type="search"
           name="q"
           value="{{ query | e }}"
           placeholder="Search by name, username, summary, location…"
-          style="flex:1;padding:0.4rem 0.6rem;font-size:1rem;"
+          class="profile-search-input"
           autofocus
         >
         <button type="submit" class="button button--primary">Search</button>

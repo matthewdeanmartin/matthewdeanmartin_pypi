@@ -1138,3 +1138,60 @@ textarea {
     flex-direction: column;
   }
 }
+
+.publisher-meta { margin-top:0.5rem; }
+.portfolio-more { margin-top: 0.75rem; }
+.verification-steps { cursor:pointer;font-size:0.85rem; }
+.verification-log { margin:0.5rem 0 0 1rem;padding:0;font-size:0.8rem;font-family:monospace;white-space:pre-wrap; }
+.proof-item { margin-bottom: 1.5rem; }
+.proof-label { margin-bottom: 0.25rem; }
+.proof-text { white-space: pre-wrap; word-break: break-all; background: #f5f5f5; padding: 0.75rem; border-radius: 4px; font-size: 0.8rem; }
+.profile-search { display:flex;gap:0.5rem;align-items:center; }
+.profile-search-input { flex:1;padding:0.4rem 0.6rem;font-size:1rem; }
+
+.profile-intro {
+  background: radial-gradient(ellipse at 85% 24%, #214e62, transparent 65%), #142f40;
+  color: #fff;
+  border-bottom: 5px solid #5ec4c5;
+}
+.intro-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(230px, 295px);
+  gap: clamp(1.5rem, 5vw, 6rem);
+  align-items: center;
+  padding-block: clamp(2rem, 5vw, 4.75rem);
+}
+.profile-account, .profile-location {
+  color: #abe3e4;
+  font: 0.96rem var(--pypi-ds-font-code);
+}
+.profile-account:hover { color: white; }
+.profile-intro h1 {
+  color: white;
+  font: 500 clamp(2.5rem, 5vw, 4.25rem)/1.06 Georgia, serif;
+  letter-spacing: -0.04em;
+  margin: 0.65rem 0 1rem;
+}
+.profile-intro__summary { max-width: 52ch; font-size: 1.16rem; line-height: 1.55; }
+.profile-location { margin: 1.4rem 0 0; }
+.profile-index { display: grid; border-top: 1px solid #7eabb6; }
+.profile-index a {
+  display: grid;
+  grid-template-columns: minmax(2.4rem, max-content) 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.55rem 0.2rem;
+  color: white;
+  border-bottom: 1px solid #7396a2;
+  text-decoration: none;
+}
+.profile-index strong { font: 2.1rem/1.2 Georgia, serif; }
+.profile-index a:hover span { text-decoration: underline; }
+.profile-intro a:focus-visible { outline-color: #ffd343; }
+@media (max-width: 760px) {
+  .intro-layout { grid-template-columns: 1fr; }
+  .profile-index a { padding-block: 0.4rem; }
+}
+
+.file-card__body, .project-panel, .sidebar-section { overflow-wrap: anywhere; }
+.project-panel pre { max-width: 100%; white-space: pre-wrap; }

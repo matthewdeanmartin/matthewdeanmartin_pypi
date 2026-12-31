@@ -2,6 +2,10 @@
 
 `pypi-profile` is a PyPI-centered profile site generator for package publishers. It lets you keep profile data in `pypi_profile.toml`, sign public identity claims, render a live or static site, and ship the same profile data inside a Python package.
 
+[Browse Matthew Martin’s live PyPI profile](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/) · [Package portfolio](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/packages/) · [Résumé](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/resume/)
+
+[![Matthew Martin’s profile with links to 66 Python packages, six projects, work history, and identity verification.](screenshots/static_site.png)](https://matthewdeanmartin.github.io/matthewdeanmartin_pypi/)
+
 ## What ships today
 
 The current implementation includes:

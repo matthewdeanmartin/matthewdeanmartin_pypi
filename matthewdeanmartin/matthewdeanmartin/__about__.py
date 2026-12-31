@@ -18,8 +18,8 @@ __version__ = "0.1.0"
 __description__ = "PyPI profile data and plugin for pypi-profile — Matthew Martin's packages."
 __readme__ = "README.md"
 __credits__ = [{"name": "Matthew Martin", "email": "matthewdeanmartin@gmail.com"}]
-__keywords__ = ["pypi", "profile", "plugin"]
+__keywords__ = ["pypi", "pypi-profile", "developer-profile", "plugin"]
 __license__ = "MIT"
-__requires_python__ = ">=3.10"
+__requires_python__ = ">=3.11"
 __status__ = "3 - Alpha"
 __dependencies__ = ["pypi-profile>=0.1.0"]

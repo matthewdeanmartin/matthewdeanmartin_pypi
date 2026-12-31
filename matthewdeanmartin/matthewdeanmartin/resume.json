@@ -2,14 +2,14 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Matthew Dean Martin",
-    "label": "Python Developer & Open Source Maintainer",
+    "label": "DevOps Engineer",
     "image": "",
     "email": "matthewdeanmartin@gmail.com",
     "phone": "",
     "url": "https://github.com/matthewdeanmartin",
-    "summary": "Python developer and open-source maintainer. Author of 50+ packages on PyPI covering packaging, code quality, and developer utilities. Available for consulting and contracting work.",
+    "summary": "Architect, DevOps specialist, developer of cloud native applications in Python and TypeScript.",
     "location": {
-      "city": "",
+      "city": "Herndon",
       "region": "Virginia",
       "countryCode": "US"
     },
@@ -28,211 +28,149 @@
   },
   "work": [
     {
-      "name": "Booz Allen Hamilton",
+      "name": "Booz Allen",
       "position": "DevOps Engineer",
       "startDate": "2025-02",
-      "summary": "Wrote infrastructure as code for a federal financial institution using Typescript CDK, Gitlab, and Bash, including unit, integration and snapshot tests. Python serverless application development using Lambda, SQS, SNS, S3, Eventbridge, and DynamoDB. Created and maintained deployment pipelines integrating Angular, Java, and Python applications with AWS services deployed to ECS. Established quality gates to shift-left problem detection. Also participated in a short project using AWS Glue.",
       "highlights": [
-        "Infrastructure as code with Typescript CDK",
-        "Python serverless on Lambda, SQS, SNS, S3, Eventbridge, DynamoDB",
-        "CI/CD pipelines for Angular, Java, and Python to ECS",
-        "AWS Glue"
-      ],
-      "location": {
-        "city": "McLean",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
+        "Wrote TypeScript CDK to deploy AWS Cloud infrastructure for a payments application.",
+        "Maintained GitLab pipelines for automated deployment using Bash, YAML and Docker. My pipelines ran unattended and caught code quality problems early.",
+        "Created and maintained deployment pipelines in GitLab to comply with the organization’s change controls. Established and implemented quality gates to shift-left problem detection to earlier in the development lifecycle.",
+        "Wrote GitLab pipelines to integrate Angular, Java, Python, PostgreSQL applications with AWS cloud services and deployed them to ECS.",
+        "Wrote infrastructure as code for a federal financial institution using TypeScript CDK, GitLab, Bash, including unit, integration and snapshot tests. Tests found unexpected changes, bugs, and security issues.",
+        "Wrote serverless parts of a data transfer application with Lambda compute orchestrated with EventBridge and SQS queues.",
+        "Worked with the client to architect AWS serverless application. Developed it using Python Lambdas, SQS, SNS, S3, EventBridge, DynamoDB. Features chosen to guarantee run to completion, with retries and failure alerts.",
+        "Supported a CloudWatch Alerts application which alerted the Site Reliability team of issues. Wrote scripts to support site reliability run books for event remediation, for payment failures or accounting file transmission failures.",
+        "Handwrote code in an environment that banned LLM code generation until recently.",
+        "Used Claude Code and Duo for AI coding in a variety of workflows to deliver much more code without a reduction in quality.",
+        "Responsible for ongoing cybersecurity scanning and response for the team’s applications."
+      ]
     },
     {
-      "name": "Apex Systems (Capital One)",
-      "position": "AWS Cloud Developer",
-      "startDate": "2024-11",
-      "endDate": "2024-12",
-      "summary": "Worked at Capital One in McLean as part of a larger team doing AWS Cybersecurity. Python development with Cloud Custodian, internal tools, boto3 and most AWS services. Incidental Bash development. Laid off for budget reasons after landing several merge requests.",
-      "highlights": [
-        "Python with Cloud Custodian and boto3",
-        "AWS Cybersecurity tooling"
-      ],
-      "location": {
-        "city": "McLean",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
-    },
-    {
-      "name": "ARETUM",
-      "position": "Technical Lead and Python Developer",
+      "name": "Artemis Consulting",
+      "position": "Python and AWS Cloud Developer",
       "startDate": "2019-09",
-      "endDate": "2024-09",
-      "summary": "Technical lead for a Python-based search engine for legal documents at the Library of Congress, USCO (formerly Artemis Consulting, renamed Aretum in 2024). Wrote, refactored and upgraded three microservices, two ETL processes, and several AWS Lambdas for search, emailing, and bookmarking. Selected AWS services and wrote Terraform. Led a team in a cloud-native application using SAFe-style Agile with 3-month PI planning and 3-week sprints. Managed full Federal SDLC including A&A, ATO, POAMs, and Change Requests. Participated in technical interviewing, onboarding, mentoring, and PIPs.",
       "highlights": [
-        "Python microservices, ETL, and Lambda at Library of Congress",
-        "Terraform infrastructure as code",
-        "SAFe Agile PI planning over 5 years with no sprint gaps",
-        "Federal SDLC: A&A, ATO, POAMs, Change Requests",
-        "LocalStack and moto for cloud simulation"
+        "Wrote backend Python code for US Copyright Office for OpenAPI microservices support copyright search.",
+        "Wrote AWS cloud native microservices hosted in ECS, with API Gateway, SQS, AWS Lambda and Elasticsearch integrations.",
+        "Wrote Python microservices hosted in ECS. Wrote GitLab build scripts that deployed all artifacts to ECR. Wrote Terraform code to deploy all other parts of application.",
+        "I wrote the Angular build script and unit tests, using a variety of front end testing methodologies, including test harness, snapshot, end-to-end. Participated in some front end tickets.",
+        "Did release management and implementation. I worked as a team to get major and emergency releases approved by the Change Control Board.",
+        "Worked with project manager to obtain Authority to Operate (ATO), safely and with minimal disruption to customers.",
+        "Supported code and configuration for OAuth and JWT integration with microservices. Also integrated our applications into Keycloak and Login.gov.",
+        "Did unit testing with pytest. Also used LocalStack/Moto, load testing, end-to-end testing.",
+        "Used Locust and Python to load and performance test microservices.",
+        "Maintained good relationships with the client. Participated and complied with all areas of Agile Scrum and SAFe software methodology.",
+        "Made architectural decisions, including AWS service choice, messaging strategy, scaling and reliability strategies.",
+        "Created diagrams and ensured that architectural decisions were compatible with other applications, compliant with FedRAMP restrictions and suitable for long-term use in the Federal Government.",
+        "Wrote Python for microservices, TypeScript for frontend, GitLab build scripts, Terraform code for AWS infrastructure, OpenSearch/Elasticsearch, DynamoDB, Redis and PostgreSQL for persistence.",
+        "Led technical team to deliver the Public Record copyright search engine to production, starting from a greenfield application.",
+        "Supervised software developers, a tester and a business analyst. Conducted technical interviews, wrote tickets, set quality standards, filled skill gaps, retained core dev team for five years.",
+        "Supervised a small team of software developers. I was responsible for mentoring, onboarding, interviewing and developer workstation setup.",
+        "Wrote Python ETL running in ECS for long-running tasks. Worked with Athena for ad hoc queries. Worked with AWS Glue for proof of concept of Oracle to PostgreSQL data import."
       ],
-      "location": {
-        "city": "Bethesda",
-        "region": "Maryland",
-        "countryCode": "US"
-      }
+      "endDate": "2024-10"
     },
     {
-      "name": "ASRC Federal",
+      "name": "ASRC",
       "position": "Systems Architect",
       "startDate": "2019-03",
-      "endDate": "2019-09",
-      "summary": "Support contract for USPTO. Worked with the Architecture Division to introduce new technologies. Proof of concepts for Docker, Kubernetes, Jenkins, Azure LUIS chatbot, UIPath RPA, and Xibo kiosk application on EC2.",
       "highlights": [
-        "Docker, Kubernetes, Jenkins PoCs",
-        "Azure pre-LLM LUIS chatbot",
-        "UIPath RPA proof of concept",
-        "Xibo kiosk on EC2 lift-and-shift"
+        "US Patent & Trademark Office (USPTO): Proofs of concept for Docker, UiPath RPA, chatbots.",
+        "Researched and provided advice on technology choice for dockerization, movement to the cloud and container orchestration with Red Hat OpenShift/Kubernetes.",
+        "Setup Xibo kiosk proof of concept in AWS EC2 to display employee outreach information in hallways. Wrote Azure chatbot proof of concept for use in server operation and problem remediation."
       ],
-      "location": {
-        "city": "Alexandria",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
+      "endDate": "2019-09"
     },
     {
-      "name": "BCW Global",
-      "position": "Senior Development Engineer",
-      "startDate": "2016-07",
-      "endDate": "2019-03",
-      "summary": "Supervised team, wrote code, managed build server and AWS infrastructure for 30-60 servers. Maintained and created machine learning models with scikit-learn (random forest). Used pandas for data processing. Evaluated and migrated architecture components (SQS to Redis, Celery to Step Functions). Wrote infrastructure as code with Ansible. Built comprehensive bash/python build scripts. Split monolith into five components including two microservices using Swagger REST APIs on Docker. Managed Ubuntu and CentOS/RHEL servers. (Company formerly Burson-Marsteller.)",
+      "name": "Burson Marsteller",
+      "position": "Software Developer",
+      "startDate": "2016-06",
       "highlights": [
-        "scikit-learn random forest machine learning models",
-        "Monolith to microservices using Swagger/Docker",
-        "Ansible infrastructure as code",
-        "AWS administration for 30-60 servers",
-        "SQS to Redis and Celery to Step Functions migrations"
+        "Did maintenance development for AWS cloud native applications.",
+        "Fixed bugs for existing Angular and Django application to fix performance problems.",
+        "Maintenance development on legacy marketing and public relations analytics applications.",
+        "Managed AWS bill and cut AWS spending by scaling down and finding jobs that were consuming excessive compute.",
+        "Configured AWS VPC, subnets, VPC peering and security groups to secure applications and keep them safe from security vulnerabilities.",
+        "To avoid manual building of servers, used Packer, Docker, Vagrant, Ansible and other Infrastructure-as-Code patterns.",
+        "Wrote code for serverless data collection job manager with Step Functions, AWS Lambdas to avoid long-term server maintenance and costs.",
+        "Linux server administration for end-to-end problem handling in AWS EC2 machines to fix server stability.",
+        "Supervised a small team of software developers in two cities.",
+        "Maintained pre-existing machine learning models and wrote new machine learning models with Scikit-learn, random forest models in particular. Used pandas for data processing. I also did new development including Scikit-learn modeling and social media reports.",
+        "Split our monolith application into five components, two microservices using Swagger REST APIs running on Docker. Having simplified the “Big Ball of Mud,” development could safely resume."
       ],
-      "location": {
-        "city": "Washington",
-        "region": "District of Columbia",
-        "countryCode": "US"
-      }
+      "endDate": "2019-03"
     },
     {
       "name": "Fors Marsh",
-      "position": "Senior Software Engineer I",
-      "startDate": "2015-01",
-      "endDate": "2016-06",
-      "summary": "Python application development for a NIST contract: maintained a Python 3 GUI application for a password research study, refactored and put under automated unit tests, created an internal library over TKInter, and produced a packaged application runnable without a pre-existing Python runtime. Also .NET development for Veterans Administration: entity framework auth store, WIF SSO, ASP.NET WebAPI, WCF services with async Task library, TFS automated build pipeline.",
-      "highlights": [
-        "Python 3 TKInter GUI application for NIST password research study",
-        ".NET/C# WebAPI and WCF for VA SSO",
-        "TFS automated build with nUnit",
-        "WCF performance tuning with async Task library"
-      ],
-      "location": {
-        "city": "Arlington",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
-    },
-    {
-      "name": "Benten Technologies, Inc.",
-      "position": "Senior .NET Developer",
+      "position": "Senior Software Engineer",
       "startDate": "2014-07",
-      "endDate": "2014-12",
-      "summary": "Staffing agency placement at Fors Marsh. Contract converted to direct employment at Fors Marsh.",
-      "location": {
-        "city": "Arlington",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
-    },
-    {
-      "name": "CACI International Inc",
-      "position": "JavaScript and C# Software Developer III",
-      "startDate": "2013-02",
-      "endDate": "2014-07",
-      "summary": "Application development and maintenance for a budgeting application at the Pentagon (Secret Clearance required). Migrated UI from Oracle Forms to ASP.NET WebForms/MVC/SPA with Oracle/PL-SQL backend. Improved response times from 10-15 seconds to near-instant. Also fixed severe Word document generation performance: solved multi-threading races and deadlocks using Parallel Task Library and WCF, reducing overnight failures to 3-5 minute runs despite 50x more workload.",
       "highlights": [
-        "Oracle Forms to ASP.NET MVC/SPA migration",
-        "10-15s response times reduced to instant",
-        "Word document generation overnight to 3-5 minutes via PTL and WCF",
-        "Secret Clearance"
+        "Supported contracts for NIST and Veterans Affairs, .NET and Python.",
+        "Supported AD FS authentication server integration for microservices.",
+        "Wrote HTML, CSS, JavaScript for a resume submission application for VA recruitment.",
+        "Used C#, SQL Server, .NET to create data import processes for NIST survey data.",
+        "Made interactive survey software in Python reliable and deployable to end-user machines.",
+        "Migrated websites to HTML5 and from JavaScript to TypeScript. This found bugs and reduced future maintenance costs.",
+        "I established an end-to-end automated TFS build, customized for NUnit tests. Wrote PowerShell scripts to automate certain build tasks and deployment tasks."
       ],
-      "location": {
-        "city": "Arlington",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
+      "endDate": "2016-06"
     },
     {
-      "name": "AboutWeb, LLC",
-      "position": "JavaScript and C# Software Developer III",
+      "name": "CACI",
+      "position": "Software Developer",
       "startDate": "2012-08",
-      "endDate": "2013-02",
-      "summary": "Staffing agency placement at CACI. Contract converted to direct employment at CACI.",
-      "location": {
-        "city": "Arlington",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
+      "highlights": [
+        "DoD at the Pentagon: JavaScript, ASP.NET/C#, Oracle application development.",
+        "Maintenance developer for a JavaScript, Telerik and ASP.NET hybrid front end.",
+        "Solved speed, reliability problems with a backend application that generated budget documents."
+      ],
+      "endDate": "2014-07"
     },
     {
       "name": "Procentrix",
       "position": "Senior Consultant",
       "startDate": "2008-05",
-      "endDate": "2012-08",
-      "summary": "Application and maintenance development for TSA. Full-stack .NET maintenance on a line-of-business application upgraded from .NET 1.1 to 3.5. Set up a complete continuous integration system evolving from VSS/Luntbuild to Subversion/TeamCity. Lead developer on a 3-person team moving ~15 releases through TSA's SDLC. Refactored a .NET/LLBGen travel scheduler for reuse by a new department. Extracted data to a star schema for SQL Server Analysis Services cubes. Created a SharePoint proof-of-concept web part. Reduced logged errors from hundreds/day to several/week via automated tests.",
       "highlights": [
-        ".NET 1.1 to 3.5 upgrade for TSA LOB application",
-        "CI pipeline: VSS/Luntbuild to Subversion/TeamCity",
-        "~15 releases through TSA SDLC",
-        "SQL Server Analysis Services star schema",
-        "XSS and SQL Injection vulnerability identification"
+        "I maintained a C#, ASP.NET and SQL Server application for TSA to track investigation cases."
       ],
-      "location": {
-        "city": "Arlington",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
+      "endDate": "2012-08"
     },
     {
-      "name": "Engility (formerly Dynamics Research Corporation)",
-      "position": "Software Developer III",
+      "name": "DRC",
+      "position": "DBA/Software Developer III",
       "startDate": "2005-05",
-      "endDate": "2008-05",
-      "summary": "DBA and application maintenance for USAF. Migrated ASP Classic application to ASP.NET 2.0, including a 508-accessible interface. Wrote a web-based data interface tool between Oracle scheduling and SQL Server for a simulation model. Upgraded all DTS packages to SSIS. Wrote TSQL for new metrics. Automated SQL Server backup scripts. Created prototype SSAS cubes with MDX.",
       "highlights": [
-        "ASP Classic to ASP.NET 2.0 migration with 508 accessibility",
-        "DTS to SSIS upgrade",
-        "SQL Server Analysis Services cube prototype",
-        "Oracle-to-SQL Server data interface tool"
+        "Supported contracts for USAF and NARA: SQL DBA and C#/ASP.NET development for various simulation and aircraft maintenance applications.",
+        "Did SQL Server DBA tasks as well as application development in C#, ASP, ASP.NET.",
+        "Wrote T-SQL to support automated backups. Performed security hardening. Used scheduled events for monitoring and alerts by email.",
+        "Supported SQL DTS and SSIS data transfer products for moving data between systems."
       ],
-      "location": {
-        "city": "Arlington",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
+      "endDate": "2008-05"
     },
     {
       "name": "Prince William County",
       "position": "Systems Developer I",
       "startDate": "1998-10",
-      "endDate": "2005-05",
-      "summary": "Application support and development for the county tax office. Maintenance on a closed-source client-server tax application with report writing (mailing tens of thousands of tax bills) and SQL Server interop via triggers and stored procedures. Built a large integrated tax billing application using MS Access, XML, SQL Server, and custom unit tests. Wrote numerous TSQL procedures, DTS, MS-Access, and custom import/export packages for interfaces with banks and other government agencies. Data quality analysis using MS-Access cross-tabs on a Visual FoxPro system.",
       "highlights": [
-        "Tax billing application in MS Access, XML, SQL Server",
-        "DTS and custom bank/government data exchange interfaces",
-        "VB6, VBA, T-SQL, Visual FoxPro data quality"
+        "Application support for COTS tax application and development of supplementary applications for Microsoft Access.",
+        "Did database development and management with SQL Server for support of accounting reports and tax bill generation. Wrote SQL queries and SQL stored procedures for finding data quality problems before they reached tax bills."
       ],
-      "location": {
-        "city": "Woodbridge",
-        "region": "Virginia",
-        "countryCode": "US"
-      }
+      "endDate": "2005-05"
     }
   ],
   "volunteer": [],
-  "education": [],
+  "education": [
+    {
+      "institution": "University of Akron",
+      "area": "Finance",
+      "studyType": "BSBA"
+    },
+    {
+      "institution": "University of Akron",
+      "area": "Economics",
+      "studyType": "Masters"
+    }
+  ],
   "awards": [],
   "certificates": [],
   "publications": [],
@@ -240,37 +178,107 @@
     {
       "name": "Python",
       "level": "Expert",
-      "keywords": ["packaging", "CLI", "async", "FastAPI", "Pydantic", "uv", "hatch", "boto3", "Lambda", "scikit-learn", "pandas"]
+      "keywords": [
+        "packaging",
+        "CLI",
+        "async",
+        "FastAPI",
+        "Pydantic",
+        "uv",
+        "hatch",
+        "boto3",
+        "Lambda",
+        "scikit-learn",
+        "pandas"
+      ]
     },
     {
       "name": "AI Tooling",
       "level": "Expert",
-      "keywords": ["LLM", "prompt engineering", "Claude", "OpenAI", "shell automation"]
+      "keywords": [
+        "LLM",
+        "prompt engineering",
+        "Claude",
+        "OpenAI",
+        "shell automation"
+      ]
     },
     {
       "name": "DevOps",
       "level": "Expert",
-      "keywords": ["GitHub Actions", "GitLab CI", "Docker", "Kubernetes", "CI/CD", "Terraform", "Ansible", "CDK", "tox", "pre-commit"]
+      "keywords": [
+        "GitHub Actions",
+        "GitLab CI",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Terraform",
+        "Ansible",
+        "CDK",
+        "tox",
+        "pre-commit"
+      ]
     },
     {
       "name": "AWS",
       "level": "Expert",
-      "keywords": ["Lambda", "SQS", "SNS", "S3", "Eventbridge", "DynamoDB", "ECS", "Glue", "Step Functions", "EC2"]
+      "keywords": [
+        "Lambda",
+        "SQS",
+        "SNS",
+        "S3",
+        "Eventbridge",
+        "DynamoDB",
+        "ECS",
+        "Glue",
+        "Step Functions",
+        "EC2"
+      ]
     },
     {
       "name": "Code Quality",
       "level": "Expert",
-      "keywords": ["mypy", "ruff", "pylint", "bandit", "pytest", "hypothesis"]
+      "keywords": [
+        "mypy",
+        "ruff",
+        "pylint",
+        "bandit",
+        "pytest",
+        "hypothesis"
+      ]
     },
     {
       "name": ".NET / C#",
       "level": "Intermediate",
-      "keywords": ["ASP.NET", "WebForms", "MVC", "WCF", "Task Parallel Library", "Entity Framework"]
+      "keywords": [
+        "ASP.NET",
+        "WebForms",
+        "MVC",
+        "WCF",
+        "Task Parallel Library",
+        "Entity Framework"
+      ]
     },
     {
       "name": "Databases",
       "level": "Intermediate",
-      "keywords": ["SQL Server", "T-SQL", "Oracle", "PL-SQL", "DTS", "SSIS", "SSAS", "PostgreSQL"]
+      "keywords": [
+        "SQL Server",
+        "T-SQL",
+        "Oracle",
+        "PL-SQL",
+        "DTS",
+        "SSIS",
+        "SSAS",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "keywords": [
+        "AWS CDK",
+        "Angular"
+      ]
     }
   ],
   "languages": [
@@ -282,43 +290,44 @@
   "interests": [
     {
       "name": "Open Source",
-      "keywords": ["PyPI", "packaging", "developer tools"]
+      "keywords": [
+        "PyPI",
+        "packaging",
+        "developer tools"
+      ]
     }
   ],
   "references": [],
   "projects": [
     {
-      "name": "pypi-profile",
-      "description": "The missing PyPI profile page — pipx-installable, plugin-extensible profile site generator for PyPI publishers.",
-      "highlights": [],
-      "keywords": ["pypi", "profile", "FastAPI", "Jinja2"],
-      "startDate": "2026-01",
-      "url": "https://github.com/matthewdeanmartin/matthewdeanmartin_pypi",
-      "roles": ["creator"],
-      "entity": "matthewdeanmartin",
-      "type": "application"
+      "name": "Ghost in the Lenovo",
+      "url": "https://github.com/matthewdeanmartin/ghost",
+      "description": "AI generated app that uses a local model to execute monitoring and runbooks on a single-computer. This site-reliability agent is used to take action on problems like restarting docker desktop"
     },
     {
-      "name": "ai-shell",
-      "description": "AI-powered shell command assistant. Suggests and runs shell commands using LLMs.",
-      "highlights": [],
-      "keywords": ["AI", "shell", "CLI", "LLM"],
-      "startDate": "2023-01",
+      "name": "ai_shell",
       "url": "https://github.com/matthewdeanmartin/ai_shell",
-      "roles": ["creator"],
-      "entity": "matthewdeanmartin",
-      "type": "application"
+      "description": "Partially handwritten python code to create a Claude Code coding agent a few years before it was viable. Worked for contrived bug fixes."
     },
     {
-      "name": "metametameta",
-      "description": "Automated pyproject.toml metadata fixer and validator.",
-      "highlights": [],
-      "keywords": ["packaging", "pyproject", "metadata"],
-      "startDate": "2022-01",
-      "url": "https://github.com/matthewdeanmartin/metametameta",
-      "roles": ["creator"],
-      "entity": "matthewdeanmartin",
-      "type": "library"
+      "name": "paipi",
+      "url": "https://github.com/matthewdeanmartin/paipi",
+      "description": "AI generated project to demonstrate RAG. Allows for searching for python packages and generating the ones that don’t exist."
+    },
+    {
+      "name": "Dedlin",
+      "url": "https://github.com/matthewdeanmartin/dedlin/tree/last_code_before_ai",
+      "description": "Python text editor simular to edlin. Written to see if it would make for a good interview question."
+    },
+    {
+      "name": "jiggle_version",
+      "url": "https://github.com/matthewdeanmartin/jiggle_version/tree/last_code_before_ai",
+      "description": "Python version number management and synchronization tool."
+    },
+    {
+      "name": "Toki pona parser",
+      "url": "https://github.com/matthewdeanmartin/tokipona.parser/tree/last_code_before_ai",
+      "description": "Natural language parser in C#/.NET using mostly order of operator precedence to parse an artificial language. Useful for spell, grammar check, syntax highlighting and linguistic gloss creation."
     }
   ]
 }

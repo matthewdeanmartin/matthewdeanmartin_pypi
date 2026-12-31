@@ -115,6 +115,7 @@ class ProjectEntry(BaseModel):
 
 
 class WorkEntry(BaseModel):
+    highlights: list[str] = []
     organization: str
     title: str = ""
     start_date: str = ""

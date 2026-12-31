@@ -28,6 +28,16 @@ def test_build_creates_index(built_site: Path) -> None:
     assert (built_site / "index.html").exists()
 
 
+def test_static_pages_enforce_csp(built_site: Path) -> None:
+    """Static hosts can enforce the profile policy directly from the HTML."""
+    for page in built_site.rglob("*.html"):
+        html = page.read_text(encoding="utf-8")
+        assert html.index('http-equiv="Content-Security-Policy"') < html.index('rel="stylesheet"')
+        assert "unsafe-inline" not in html
+        assert " style=" not in html
+    assert (built_site / "static/pypi_ds/js/verification.js").is_file()
+
+
 def test_build_creates_all_pages(built_site: Path) -> None:
     expected = [
         "index.html",
