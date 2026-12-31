@@ -22,4 +22,4 @@ __keywords__ = ["pypi", "pypi-profile", "developer-profile", "plugin"]
 __license__ = "MIT"
 __requires_python__ = ">=3.11"
 __status__ = "3 - Alpha"
-__dependencies__ = ["pypi-profile>=0.1.0"]
+__dependencies__ = ["pypi-profile>=0.4.0"]

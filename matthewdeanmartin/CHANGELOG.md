@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Requires pypi-profile 0.4.0 or newer for résumé highlights and Content Security Policy support.
 - Requires Python 3.11 or newer; Python 3.10 is no longer supported.
 
 ## [0.1.0] - 2026-05-16

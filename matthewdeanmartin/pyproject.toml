@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "pypi-profile>=0.1.0",
+    "pypi-profile>=0.4.0",
 ]
 
 [project.urls]

@@ -54,7 +54,5 @@ automatically.
 
 Select the package in **Actions → Prepare Package Release**. KACL-M uses the component’s changelog, updates its version files and the workspace lock, then opens a release PR. After merge, publish that component’s draft GitHub release to upload its verified wheel and source distribution through its registered PyPI publisher.
 
-For the first renderer release after 0.3.0, enter `0.5.0` explicitly. The existing `pypi-profile-v0.4.0` tag points to source that declares 0.3.0. The profile data package has its own version sequence.
-
 - [Renderer changelog](pypi_profile/CHANGELOG.md)
 - [Profile data changelog](matthewdeanmartin/CHANGELOG.md)
