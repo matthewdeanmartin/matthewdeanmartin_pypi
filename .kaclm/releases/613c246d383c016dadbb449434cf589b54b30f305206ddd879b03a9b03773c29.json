@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "tag": "matthewdeanmartin-v0.2.0",
+  "version": "0.2.0",
+  "base_sha": "9cb23aa07a20f73cef13123ca8c02cda2370cd5e",
+  "component": "matthewdeanmartin",
+  "repository": "matthewdeanmartin/matthewdeanmartin_pypi",
+  "release_id": null,
+  "tag_sha": "",
+  "changelog": "matthewdeanmartin/CHANGELOG.md",
+  "version_files": [
+    "matthewdeanmartin/pyproject.toml",
+    "matthewdeanmartin/matthewdeanmartin/__about__.py",
+    "uv.lock"
+  ]
+}
